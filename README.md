@@ -20,3 +20,4 @@ module "example" {
 
 | Module | Description |
 | ------ | ----------- |
+| [Project](modules/google/project) | Creates a project, links billing, and enables APIs. |
