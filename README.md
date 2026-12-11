@@ -22,3 +22,4 @@ module "example" {
 | ------ | ----------- |
 | [Organization Policy](modules/google/org_policy) | Manages a boolean organization policy. |
 | [Project](modules/google/project) | Creates a project, links billing, and enables APIs. |
+| [Storage Bucket](modules/google/storage_bucket) | Creates a private Cloud Storage bucket. |
