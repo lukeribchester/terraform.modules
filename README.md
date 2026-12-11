@@ -1,0 +1,22 @@
+# Terraform Modules
+
+A collection of reusable Terraform modules organized by cloud provider.
+
+## Usage
+
+Choose a module from the tables below. Replace `<module-path>` with its path from
+the repository root and `<release-tag>` with a specific release tag. Add the
+module’s required inputs inside the block.
+
+```hcl
+module "example" {
+  source = "git@github.com:lukeribchester/terraform.modules.git//<module-path>?ref=<release-tag>"
+}
+```
+
+## Providers
+
+### Google Cloud
+
+| Module | Description |
+| ------ | ----------- |
