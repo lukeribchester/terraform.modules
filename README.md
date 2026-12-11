@@ -20,4 +20,5 @@ module "example" {
 
 | Module | Description |
 | ------ | ----------- |
+| [Organization Policy](modules/google/org_policy) | Manages a boolean organization policy. |
 | [Project](modules/google/project) | Creates a project, links billing, and enables APIs. |
