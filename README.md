@@ -21,6 +21,7 @@ module "example" {
 | Module | Description |
 | ------ | ----------- |
 | [Artifact Registry Repository](modules/google/artifact_registry_repository) | Stores images or packages and manages repository access. |
+| [Cloud Run Service](modules/google/cloud_run_service) | Runs a container with a dedicated identity and explicit access grants. |
 | [Organization Policy](modules/google/org_policy) | Manages a boolean organization policy. |
 | [Project](modules/google/project) | Creates a project, links billing, and enables APIs. |
 | [Storage Bucket](modules/google/storage_bucket) | Creates a private Cloud Storage bucket. |
