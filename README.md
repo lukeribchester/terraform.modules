@@ -24,3 +24,4 @@ module "example" {
 | [Project](modules/google/project) | Creates a project, links billing, and enables APIs. |
 | [Storage Bucket](modules/google/storage_bucket) | Creates a private Cloud Storage bucket. |
 | [VPC Network](modules/google/vpc_network) | Creates a custom VPC with regional subnets and optional Private Services Access. |
+| [Workload Identity Pool](modules/google/iam_workload_identity_pool) | Federates external workloads through an OIDC provider. |
